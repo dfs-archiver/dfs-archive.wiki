@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The woman from Woodstock
 
 After another marvelous breakfast at Mrs Rigby's Diner, I was waiting to cross the street, when a lady came up behind me on a power\-wheelchair\. "I like your tie\-dye jacket," she said to me\.

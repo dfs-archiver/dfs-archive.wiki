@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Low\-tech breakfast
 
 At [Mrs Rigby's Diner](../Cranky Old Fart/COF-130), I was eating an omelet at the front counter, near the register, when a young white guy in a suit came in\. He bee\-lined to the cashier, and asked her if he could speak to the manager\.

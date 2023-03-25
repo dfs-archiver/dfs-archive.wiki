@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Man from Earth \(2007\)
 
 Science fiction movies are fun\. Who doesn't enjoy ray guns and space ships and stars shimmying past at warp factor nine? What draws me toward sci\-fi, though, is thinking about things I'll never see, stuck as I am living my limited life circa 2020 on this rock we call Earth\.

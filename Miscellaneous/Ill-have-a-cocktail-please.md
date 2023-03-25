@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # I'll have a cocktail, please\.
 
 I'd been hired for an entry\-level position in an office\. It was my first job beyond fast\-food, and I was the only man in my department\. Is an 18\-year\-old a man? Some are, I suppose, but I wasn't\.

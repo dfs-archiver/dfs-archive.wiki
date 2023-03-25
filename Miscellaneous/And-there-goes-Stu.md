@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # And there goes Stu\.
 
 Stu was a friend of mine, though in retrospect I never knew much about him\. He didn’t often talk about himself, and anyway, what do you really know about anyone in high school? He went to a different school, and he was more Leon’s friend than mine, but when Leon and I started hanging around together in high school, Stu was usually there, too\.

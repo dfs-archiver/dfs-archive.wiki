@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Fat, old, ugly, and surly
 
 _Here’s the backstory:_ I work for a company that’s been better than most, but no longer is, and they’re now outsourcing my team\. They’ve given us six months’ notice, asked us to help train our replacements, and offered a sizable bonus for employees who don’t quit before the outsourcing transition is complete\.

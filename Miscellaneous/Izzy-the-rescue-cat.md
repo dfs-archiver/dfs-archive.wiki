@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Izzy the rescue cat
 
 _This was originally six separate posts, which I've sewn together into one long entry\. It's too many words, sorry, but I love my cat and couldn't shut up\._

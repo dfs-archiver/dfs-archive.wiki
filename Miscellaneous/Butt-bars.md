@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Butt\-bars
 
 > **Another tale of riding the buses**

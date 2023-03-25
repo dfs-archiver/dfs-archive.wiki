@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Saturday's breakfast
 
 There were only three of us at the diner for breakfast — my mom, my sister Katrina, and me\. The problem was my mom, of course\.

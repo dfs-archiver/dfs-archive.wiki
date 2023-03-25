@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Lost Horizon \(1973\)
 
 _Lost Horizon_ is widely considered one of the worst movies ever made\. It's a musical, based on James Hilton's novel of the mythical Shangri\-La\. And it's not that bad\. Actually, I liked it\.

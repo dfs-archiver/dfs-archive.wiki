@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # How could I not do this?
 
 It was nothing personal — I never met the guy\. It wasn't political, either — I don’t remember his politics, and I had no politics of my own yet\. He was the Mayor, and I didn’t like him, that’s all\.

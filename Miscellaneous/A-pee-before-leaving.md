@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A pee before leaving
 
 Boulevard Park Library is a fine facility\. I'm there once a week or so, and never had any issues, until yesterday\.

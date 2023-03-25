@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # $20 for a spare toilet
 
 More than one person in a one\-toilet residence can be a problem\. When you gotta go, you gotta go, and sometimes you can't wait five minutes, so we bought this $19\.95 [Luggable Loo](https://www.rei.com/product/876179/reliance-luggable-loo-portable-toilet)\. It cost ten bucks when we bought it, but that was twenty years ago\.

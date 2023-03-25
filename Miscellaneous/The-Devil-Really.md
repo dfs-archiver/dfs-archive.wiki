@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Devil? Really?
 
 I'm a non\-believer, in God, in the Devil, in SpongeBob Squarepants, what have you\. From being raised in a Christian church, though, I sort of understand people who believe in God\. It's a comfort, and life is a bitch, so whatever helps is OK by me, long as you're not using your religion to bludgeon others\.

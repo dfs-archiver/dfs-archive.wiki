@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # And there goes Kevin
 
 “Are you going to the memorial lunch?”

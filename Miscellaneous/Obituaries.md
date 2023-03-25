@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Obituaries
 
 > _More and more people from my life have died over the years, which is to be expected\. With rare exceptions, though, they’re not the ones who deserved it\. The people who ought to be dead, like me, just keep chugging along\._

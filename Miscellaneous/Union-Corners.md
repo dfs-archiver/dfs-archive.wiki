@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Union Corners
 
 It’s been three years, today, since Steph died\. Sometimes, a few hours pass without me remembering her, but never much longer than that\.

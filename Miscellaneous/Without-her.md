@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Without her
 
 I’m quitting my job, almost certainly — but I’m not _quite_ certain\. I need to talk it over with Stephanie first, which is not an option, damn it\.

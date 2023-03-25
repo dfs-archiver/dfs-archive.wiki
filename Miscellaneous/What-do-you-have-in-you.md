@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # What do you have in you?
 
 An old friend reached out to me recently, and I'm fairly well hidden so that took some work and some luck\. Maybe it's a thing these days, that when people get older they reach into the past, knowing the end is just over the next hilltop, or the hilltop after that\. An email arrived, and the name seemed ever so slightly familiar\. It had been twenty years\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "I just want to finish my coffee\."
 
 _Once weekly I have breakfast at a restaurant, and my family is invited\. It's my way of keeping in touch, and it's very informal\. I never know who's gonna show up\. I'm there at 9AM, and sometimes eat breakfast alone, but usually there are 2\-3 Hollands\. Sometimes more\. Most times, it's good times, and it's nice being with my family again\. But… not always\._

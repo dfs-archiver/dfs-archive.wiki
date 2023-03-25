@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The camera can't be uninstalled\.
 
 This is not intended as an amusing anecdote\. It's just a frustration I want to vent\.

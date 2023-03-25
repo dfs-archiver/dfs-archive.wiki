@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Ashes
 
 After the worst day in the world, Stephanie's body was cremated, and the funeral parlor handed me her ashes in a cheap but nice black cardboard box\. The box itself was in a cheap but nice white paper bag\.

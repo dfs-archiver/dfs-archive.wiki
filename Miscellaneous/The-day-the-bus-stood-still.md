@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The day the bus stood still
 
 I was in the first front\-facing seat on the right, with a lovely view of the sideways\-seats between me and the driver\. Usually on the bus I'm looking out the window, but in the three sideways\-seats in front of me there was only one passenger, a freckle\-faced black woman wearing glasses and scrolling through her phone\. She was the lovely view I mentioned, so my face was angled out the window, but my eyes were mostly watching her\.

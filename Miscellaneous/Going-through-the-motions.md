@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Going through the motions
 
 I'm doing all the things I've always done, with frequent interruptions to scream or smash my fist into the wall or burst into tears\. When the sadness is just too much, I go for a walk\. I've walked a lot of miles the past few days\. Walked a few miles between paragraphs as I was typing this up\.

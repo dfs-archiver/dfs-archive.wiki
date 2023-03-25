@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # An unhappy ending
 
 I've lived in this apartment for 17 years, most of that time with my wife until she took leave of this life\. For almost as long, the building super has lived across the hall\.

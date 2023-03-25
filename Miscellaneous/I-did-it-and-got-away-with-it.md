@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # I did it, and got away with it
 
 It was only a dream, and I must have come in late because I'm not sure what had already happened\. Clearly a crime had been committed\. What the crime was I haven't a clue, but it was me who did it\.

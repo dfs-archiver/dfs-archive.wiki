@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Walking my Stephanie's walk
 
 My wife was kinda short and pudgy, with an egg\-shaped face\. She was cute as could be, gorgeous to me, but an uncommon combination of height, weight, and build\. If she was walking toward me, I'd always know her from two blocks away, well before I could recognize her face\.

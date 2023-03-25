@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Nuts
 
 I've known a lot of nuts in my life\. What's the polite term? "Mentally ill"? "Emotionally disturbed"? "Has issues"? Nah, _nuts_\. That's the catch\-all word for malfunctions between the ears\. You're probably nuts, and I'm absolutely nuts\.

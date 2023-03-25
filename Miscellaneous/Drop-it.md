@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Drop it\.
 
 > _**Something Blue \#4 of 5**_  

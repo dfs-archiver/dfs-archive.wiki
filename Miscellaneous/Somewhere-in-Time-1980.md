@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Somewhere in Time \(1980\)
 
 On [Mike’s recommendation](https://www.reddit.com/r/LazyCheapskate/comments/mtxoxm/time_and_again_book_report/gv3mq39/), and on 40 years of good word of mouth, I watched _Somewhere in Time_, the time travel love story starring Christopher Reeves and Jane Seymour\. It's a marvelous Hollywood romance\. I enjoyed it thoroughly, and absolutely recommend it if you haven’t seen it\. Thanks, Mike, for the nudge\.

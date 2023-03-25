@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Rock\-bottom prices
 
 If you live in Wisconsin, you probably shop at Woodman's\. It's a regional chain of _huge_ grocery stores where it's half a mile from baked goods and frozen foods, and there's a block's walk of frozen pizza choices\. They sell just about every brand of just about every product you need, and the prices are seriously low\.

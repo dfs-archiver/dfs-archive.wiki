@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Beauty technology
 
 My wife was kick\-ass remarkable in every way, and she was beautiful, but she was not 'conventionally beautiful' by the world's standards\. She always, _always_ felt uncomfortable and insecure about her appearance, but she rarely wore makeup\. She knew that no product purchased could make her look like the women in cosmetics ads\.

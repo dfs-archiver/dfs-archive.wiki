@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The House, at the end
 
 > _**Previously:**_ [The House, at the beginning](The-House-at-the-beginning)\.

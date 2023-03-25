@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Doc Bronner's soap
 
 The is not a paid endorsement, just an objective fact: Dr Bronner's Soap is the gol\-durn best bath soap ever in the whole wide world\. Is it cheap? No\. At my local market, it's $4\.39 for a single 5\-ounce bar\. A four\-pack of 3¾\-ounce Irish Spring bars costs $1\.89\. So the math says, Dr Bronner's is a lot more expensive\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Books, cheap
 
 New books are pricey\. Thrift stores and garage sales offer used books at good prices, but with a very limited selection\. The library might have the book you want, but sometimes you want to _own_ a book, not borrow it\. That's why there's [AbeBooks\.com](https://www.abebooks.com/)\. They sell used books, and cheap\.

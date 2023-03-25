@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Walk away\.
 
 Life has been lazy and safe, for me\. Never spent the night outdoors, unless it was a camp\-out\. Never been hungry, except when I’ve tried losing weight\. Never faced danger, except accidentally — poor driving, bad horsemanship, etc\. It’s been a pampered, pudgy existence, and I’ve always tried to walk away from confrontation\.

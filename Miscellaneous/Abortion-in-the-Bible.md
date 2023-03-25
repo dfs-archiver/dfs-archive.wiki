@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Abortion in the Bible
 
 Hey, let's piss people off by talking about abortion and the Bible\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # F\.A\.Q\.
 
 > _These questions are frequently or occasionally asked, or they're questions I_ wish _were asked, or questions I frequently ask myself\.\.\._

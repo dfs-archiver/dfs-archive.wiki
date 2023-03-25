@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Smooth afternoon
 
 When the future's almost done, an old, lonely man's thoughts turn to the past, and this morning I'm remembering a girl I knew _very_ briefly — for perhaps ten minutes\. It's hard to be certain about the years, so many have passed between then and now, but I was about 14\. Almost me\.

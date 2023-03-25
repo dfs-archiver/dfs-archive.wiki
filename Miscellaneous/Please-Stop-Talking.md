@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Please\. Stop\. Talking\.
 
 At one of the city's libraries, there's an alcove with four small tables arranged too tightly, next to a sunny window\. Everyone who's not goth or a vampire likes to sit there, even me\. Just four small tables, four chairs, and usually all four are taken, but on this particular afternoon there was an empty table and chair\.

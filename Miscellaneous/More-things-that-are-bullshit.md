@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # More things that are bullshit
 
 💩 **New cars\.** You know what depreciates in value quicker than a new car? _Nothing\._ Whether you're driving a shiny new Lexus with a killer sound system or a rusted and dented 1989 Toyota, if it gets you where you need to be, that's what matters\. Sure, you need a reliable vehicle \(unless you live in a city with excellent transit\), but if the car you have is reliable then what's the point of replacing it, except prestige? $30,000 or $50,000 just to keep up appearances? Hah, that's bullshit\.

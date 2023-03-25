@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Riding the water taxi, for free
 
 Hoping to minimize the number of drunk drivers on New Year's Eve, public transit was free on 12/31 in Seattle, and probably in most big cities\. It ought to _always_ be free, but that's another rant and I've [ranted that before](Free-rides)\.

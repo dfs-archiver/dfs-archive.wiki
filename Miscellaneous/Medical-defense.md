@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Medical defense
 
 My mom, 90\-something years old and always invincible, always in perfect health, fell at her home over the weekend\. Send no cards — she’s alive and reasonably well\.

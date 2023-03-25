@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Vientiane Palace
 
 Stephanie and I didn’t have many ‘bad dates’\. Even when the food was lousy or the movie sucked or the bus was late, we almost always had a good time just being with each other\.

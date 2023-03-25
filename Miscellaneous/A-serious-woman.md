@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A serious woman
 
 I was young — 19, maybe 20 — and stupid\. At the office where I worked, I'd been transferred to a different department with a brilliant boss, who was fired shortly thereafter\. The new boss who replaced her was an ass, and I soon informed him of this, which got me fired, too\. Lesson learned\. The boss gives _you_ a performance review, but you don’t get to give _him_ one\.

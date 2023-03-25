@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Slack
 
 The work ethic is so ingrained in us all, I'm a little embarrassed to admit this, but admit it I shall: I don't work very hard\.

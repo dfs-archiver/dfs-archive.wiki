@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Long odds
 
 Often I dream of my wife, Stephanie\. She was, after all, my best friend and I've never had many, my wife and I've only had one\. I still love her, of course\. I’ve never felt closer to another human, never will, and never will fully get over the heartbreak of kissing her corpse goodbye, and the infinite boredom of every moment since\.

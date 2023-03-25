@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The family
 
 > _[Previously](Visit-to-Seattle), on Mostly Words:_  

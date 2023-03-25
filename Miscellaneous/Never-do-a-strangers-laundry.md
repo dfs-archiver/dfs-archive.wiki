@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Never do a stranger's laundry
 
 When I was a little kid, of course, Mom did my laundry, but about the time I was old enough to make my own sandwiches, she decided I was old enough to do my own laundry\. I remember standing on a stool to reach the controls of the washing machine\.

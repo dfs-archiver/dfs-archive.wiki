@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Twenty years or less, is my guess\.
 
 I am not hopeful for the future\. In twenty years or less, so\-called modern western society will be unalterably changed, mostly due to climate change and increased feudalism brought about by ongoing weather disasters, environmental wreckage, the end of cheap oil, and armed confrontations over water and fuel and medicine\.

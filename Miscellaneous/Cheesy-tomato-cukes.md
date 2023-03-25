@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Cheesy tomato cukes
 
 I’m always amazed when I cook something and it comes out good, and this came out pretty good, so let me quick\-bang out the recipe before I forget it\.

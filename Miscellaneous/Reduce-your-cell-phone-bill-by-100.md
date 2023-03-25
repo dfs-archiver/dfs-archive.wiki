@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Reduce your cell phone bill by 100%
 
 Someone I vaguely know and don't particularly like mentioned in passing that he's paying "just $79 a month" for his cell phone bill\. From his tone of voice, he clearly thought this price was a steal\. Yeah, it's a steal, all right, and he paid hundreds of dollars for the phone\.

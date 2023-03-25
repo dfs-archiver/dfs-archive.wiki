@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The meaning of pi
 
 My brother is a math teacher \(retired\), who loves numbers and always has\. He and I and others in the family have an ongoing, never\-ending, heavily\-CC'd email conversation about everything in the universe, and an old friend of both me and my brother is always included in the emails, since he's been part of the living room for fifty years and he's basically family\.

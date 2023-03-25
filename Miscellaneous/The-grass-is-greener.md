@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The grass is greener
 
 There's a lady who lives down the street, and any time it's not raining she's on her hands and knees in her yard, taking care of the grass\. If there's daylight and if it's not raining, she's out there, always wearing a frumpy hat for protection from the sun, and gloves, and an apron that extends past her knees\.

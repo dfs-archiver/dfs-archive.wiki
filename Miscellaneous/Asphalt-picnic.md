@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Asphalt picnic
 
 Why would a family of eight — momma, poppa, and six kids ranging from two to twelve — have a picnic where the sidewalk meets the parking lot of a Dollar Store? There are no trees, no benches, no chairs, not even a strip of grass between the street and the sidewalk, but there they were, sitting on the concrete, sharing sandwiches and beer from home \(assuming they had a home\) and chips and soda \(maybe bought at the Dollar Store?\)\.

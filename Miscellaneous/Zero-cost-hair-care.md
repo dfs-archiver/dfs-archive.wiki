@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Zero\-cost hair\-care
 
 No\-one has asked or ever will, but I'm going to share the secrets of my hair\-care regimen\. You might want to take notes\.

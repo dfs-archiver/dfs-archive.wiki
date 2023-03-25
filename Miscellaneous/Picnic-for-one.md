@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Picnic for one
 
 The world has been weighing heavy on me, for obvious reasons — watch the news — and by yesterday morning I'd had enough\. It was a beautiful, sunny day, so I gave myself a picnic\.

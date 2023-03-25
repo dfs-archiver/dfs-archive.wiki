@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Old noir and science fiction
 
 > _I'm having my own film festival of old noir and science fiction, and you're invited\! Eight reviews below, with no spoilers\. All movies free on YouTube, and without commercials if you have a good adblocker\. If it’s TL/DR, my recommendations are_ [The Brain That Wouldn’t Die](https://www.youtube.com/watch?v=cpkNLZXjbkA) _\(1962\) and, slightly less enthusiastically,_ [Shield for Murder](https://www.youtube.com/watch?v=5NGRKhD2A_Y) _\(1954\)\._

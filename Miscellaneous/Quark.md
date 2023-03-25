@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Quark
 
 Let me start by saying, "Oh, my\."

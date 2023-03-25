@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The floating bridge
 
 I’m an infrastructure geek, intrigued by the planning and architecture and design that lets millions of people live and get around in a geographically small urban area\. If you don’t share that enthusiasm, please forgive the next eight paragraphs\.

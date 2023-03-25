@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Very bad writing
 
 I'm disappointed with at least half of what I write, but I publish it anyway\. That's the joy of "do it yourself" — nobody tells you not to\. Some of the crap I've written, though, is so crappy even _I_ knew better than to show it to anyone\. This, for example…

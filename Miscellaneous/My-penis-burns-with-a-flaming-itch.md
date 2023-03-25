@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My penis burns with a flaming itch\.
 
 Can’t speak for ordinary humans, since I have no experience with "ordinary," but often I talk to myself when I’m alone\.

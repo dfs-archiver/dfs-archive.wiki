@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bea
 
 A couple of months ago, a man dressed as a woman entertained and serenaded the passengers on a \#128 bus I was riding\. [She gave us a delightful show](At-the-Screaming-Baby-Library)\.

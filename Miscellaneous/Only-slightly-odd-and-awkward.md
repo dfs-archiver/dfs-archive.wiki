@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Only slightly odd and awkward
 
 > _Recently, my weekly family breakfasts have been mostly fireworks\-free\. Sometimes they're pleasant, sometimes boring\. Yesterday's was only slightly odd and awkward, but this is the diary of a fat slob, so I saved you a slice of it\._

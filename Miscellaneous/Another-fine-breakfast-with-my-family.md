@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Another fine breakfast with my family
 
 My mom and sister Katrina live together, and come to the family breakfasts together almost every Saturday\. Mom doesn't drive, so when Katrina has somewhere else to be on Saturday morning, Mom has no ride\. Being Mom, she freaks out about this, and during those weeks there are always half a dozen text messages from her, about how she's trying to arrange another ride\. Sometimes she's talked Clay or Dick into driving 30 miles out of their way to bring her\. Sometimes they've said no, and Mom misses that week's breakfast\.

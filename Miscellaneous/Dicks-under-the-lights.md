@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Dick's under the lights
 
 Since moving back to Seattle earlier this year, I've enjoyed a dozen meals at Dick's, always the _same_ meal — two Deluxe and two fries\. Always it's been fine, and always it's been lunch\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The best Christmas ever
 
 When a co\-worker told me about her harried \(but safely masked\) holiday shopping, making a list and checking it twice for everyone in her family and her circle of friends, I listened, smiled, and nodded, and now I’ll tell you what I had the good sense not to tell her: I don’t do Christmas\.

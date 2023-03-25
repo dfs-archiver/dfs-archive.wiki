@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Outsource this\.
 
 _TL/DR? They wanted me to help with outsourcing some jobs to Mexico\. I helped\._

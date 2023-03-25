@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The day I became lazy
 
 I became lazy many years ago, when I was 16 years old, working at my first job at a grocery store\. Being the new kid I was always answering the call for "cleanup on aisle whatever" when there were broken jars of jam or spaghetti sauce or whatever\.

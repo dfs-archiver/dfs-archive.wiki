@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Algiers \(1938\)
 
 Here's the thing about watching old movies: A lot of them stink\. A lot are forgettable\. Often I give up and click off\.

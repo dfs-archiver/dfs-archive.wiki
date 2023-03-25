@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # So I bailed\.
 
 I've been at this job for several years\. It's an office job, and what I like best about it is that the phone rarely rings, and there aren't many interactions with customers or anyone else\. I just stare at a computer screen and click at my keyboard and listen to music from my mp3\-player\.

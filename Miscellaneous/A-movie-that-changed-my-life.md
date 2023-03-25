@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A movie that changed my life
 
 I was about twelve years old when _Harold and Maude_ came out, in 1971\. At that age I only went to the movies if my parents took us kids to see G\-rated dreck\. I wasn't much interested in movies, and never saw _Harold and Maude_, never even heard of it, until almost ten years later\.

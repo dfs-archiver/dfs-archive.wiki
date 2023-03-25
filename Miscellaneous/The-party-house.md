@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The party house
 
 The first thing to know about orgies is, please don’t call them orgies — they’re “parties\.” We were in San Francisco, America’s Sodom & Gomorrah, but no matter how liberal a city might be, you don’t want to piss off the puritans\. Also, if you call it an orgy, you’ll attract some scumbags and sketchy participants, so our orgies were _parties\._

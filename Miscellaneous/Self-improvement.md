@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Self\-improvement
 
 Sometime in the 1970s or '80s, before I gave up on improving myself, I read a few self\-improvement books\. They didn't improve me\.

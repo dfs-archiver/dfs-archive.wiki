@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My favorite maniac
 
 [John Brown](https://www.britannica.com/biography/John-Brown-American-abolitionist) \(1800\-1859\) saw slavery for what it was — institutionalized human oppression from birth to death, with everyday torture, rape, and murder\.

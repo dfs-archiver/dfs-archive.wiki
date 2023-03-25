@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Write notes to yourself\.
 
 See the title: _**Write notes to yourself**_\. I don't mean keeping a diary or journal; that's something different, though good for its own purposes\. By 'notes' I mean, when an idea occurs to you, big or small, brilliant or wacky, even ideas where you instantly see that it might not work — write or type it down in a specific place where you're keeping such notes, or send yourself an email\.

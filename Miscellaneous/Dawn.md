@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Dawn
 
 A few days ago, re\-posting yellowed text from my 1990s zine _Pathetic Life_, there was an entry where I mentioned [an old friend named Dawn](../Pathetic Life/PL-17#the-end-of-october), only to compare her to a cat that had adopted me\.

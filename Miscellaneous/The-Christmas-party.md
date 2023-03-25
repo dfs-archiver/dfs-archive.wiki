@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Christmas party
 
 > _**Company Culture \#9**_

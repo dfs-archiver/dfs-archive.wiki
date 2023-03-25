@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Things to love about COVID\-19
 
 The coronavirus is believed to have killed about 400,000 people worldwide so far\. More than 100,000 of those are Americans, like me\. Five people I know have contracted the disease, of whom one has passed away, and another seems likely to\. Three acquaintances have lost their jobs in the ongoing economic collapse\. It's a hella huge tragedy, and I offer my condolences to everyone who's lost a loved one or endured the agony wrought by this illness\.

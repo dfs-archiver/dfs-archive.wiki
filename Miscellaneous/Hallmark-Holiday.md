@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Hallmark Holiday
 
 > **by Paul Modic**

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The company
 
 My job is being outsourced, but I'm not whining about that today\. Instead I'm going to whine about the bigger picture, and try to see the layoffs from the company's perspective\. The people in charge aren't dummies, so let's figure out _why_ they're doing what they're doing\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Mom's photos
 
 Mom & Sis were late for breakfast this morning, so for a while I sat alone at Mrs Rigby's Diner, telling the waitress to expect two more people, and listening to the asswipe in an adjacent booth\.

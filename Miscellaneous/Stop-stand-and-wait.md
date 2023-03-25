@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Stop, stand, and wait\.
 
 To break the boredom of perpetual lockdown, I walk around the neighborhood once daily, unless it snows\. It didn't snow overnight, so here we go — six blocks north, one block west, six blocks south, one block east, and back to this recliner\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Free human dignity\. Come and get it\.
 
 Do we care about homelessness, and/or about the homeless? If 'we' means society, then the answer is obviously, inarguably, absolutely and emphatically **_No_**\. We don't give a quarter\-ounce fart in a twister about the homeless\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Out of the ordinary
 
 _I shall be telling this with a sigh_

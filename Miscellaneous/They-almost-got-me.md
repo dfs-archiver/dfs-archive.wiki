@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # They almost got me\.
 
 Googled the lyrics and couldn’t find squat, but the damnedest thing is, almost 50 years later I still remember some of that guitar guy’s song — the tune, and almost all of the first verse\. I was singing it as I wrote this\.

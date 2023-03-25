@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The 'secret menu' at fast\-food restaurants
 
 I've seen several articles like this: "[Ask for these secret menu items at your favorite restaurants](https://www.tasteofhome.com/article/ask-for-these-secret-menu-items-at-your-favorite-restaurants/)\." There are entire websites like [hackthemenu\.com](http://hackthemenu.com), built around the concept of ordering fast\-food menu items that aren't on the menu\. I just want to say that it's largely horse\-pucky\.

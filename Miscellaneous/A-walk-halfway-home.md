@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A walk halfway home
 
 For months now, I've been unemployed and barely looking for a job, watching my savings dwindle and enjoying movies from my recliner\. Some days, and sometimes for several days in a row, I don't get out of the recliner at all except to microwave a meal, use the toilet, or _maybe_ take a shower\.

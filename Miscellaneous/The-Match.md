@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Match
 
 > _**Write Your Own Words \#7**_

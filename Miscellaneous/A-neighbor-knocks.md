@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A neighbor knocks
 
 Knock knock\. Who's there? I don't actually say 'who's there', but I mutter to myself _Who the hell is knocking on my door?_ I peer through the peephole, and it's my neighbor from another apartment somewhere in this building\. I've seen him before, even chatted with him, but I don't know his name\. Why is he knocking on my door?

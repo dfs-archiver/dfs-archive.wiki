@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # 4th of July picnic
 
 > _[Previously](The-family), on Mostly Words:_  

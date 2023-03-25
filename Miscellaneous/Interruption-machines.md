@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Interruption machines
 
 My dratted and despicable phone company announced that my old cell phone would no longer work on their 'upgraded' system\. Oh, hooray, I had to 'upgrade'\. Had to abandon the flip\-phone I've barely used \(but also barely hated\) over the past many years\. My new phone doesn't even flip open

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Cast of Characters
 
 > _People mentioned more than once, in_ [Breakfast at the Diner](Breakfast-at-the-Diner) \(BD\), [Company Culture](Company-Culture) \(CC\), [Pathetic Life](Pathetic-Life-Diary-of-a-Fat-Slob) \(PL\), _or any other vaguely autobiographical entries\._

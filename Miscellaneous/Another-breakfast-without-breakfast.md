@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Another breakfast without breakfast
 
 This one's on me, for the most part\. I'm the one to blame\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The 4th of July, 2020
 
 > _Originally published on Reddit, a year ago today\._

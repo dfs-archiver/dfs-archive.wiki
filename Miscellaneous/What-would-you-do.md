@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # What would you do?
 
 When there's a big or biggish decision to be made, my habit is to sort through the situation by laying everything out in words\. Tonight I’m doing that, and sharing the words\. This is me, unscrewing the top of my head and showing you what's inside\.

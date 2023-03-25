@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Hate Man
 
 [Hate Man](https://en.wikipedia.org/wiki/Hate_Man) was one of the Berkeley street characters I sorta knew when I lived and worked there\. We had only a few conversations, but we waved middle fingers sometimes, or pushed shoulders over a newspaper or a Coke\.

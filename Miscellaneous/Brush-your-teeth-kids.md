@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Brush your teeth, kids\.
 
 The first thing people notice about me is that I'm overweight, but they notice my teeth, too, whenever I smile, or speak, or eat, or open my mouth\. I'm in my early 60s and I'll make it to death without needing dentures, but my teeth are ugly, stained and wobbly\.

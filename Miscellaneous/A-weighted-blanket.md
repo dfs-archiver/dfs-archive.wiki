@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A weighted blanket
 
 I've had insomnia since forever, and tried a lot of bright ideas and dumb ideas to get a good night's sleep, but this one is seems like a major breakthrough\.

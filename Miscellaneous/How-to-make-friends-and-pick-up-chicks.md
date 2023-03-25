@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # How to make friends and pick up chicks
 
 Head's up, this is _not_ one of those repulsive "pick up chicks" articles\.

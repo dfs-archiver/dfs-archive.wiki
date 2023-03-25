@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Perfect popcorn
 
 Unless they've burned it or it's leftover from yesterday, popcorn at the movies tastes fantastic\. Better even than fresh\-popped at home, and [Flavacol](https://www.amazon.com/gp/product/B004W8LT10/), or something very similar, is the reason why\.

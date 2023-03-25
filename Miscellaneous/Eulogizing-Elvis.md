@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Eulogizing Elvis
 
 It was the summer of 1977\. I was fresh out of high school, living on my own, generally disinterested in the church but not yet an atheist\. Once a month I attended the church I grew up in, and sat with my parents\. They'd be happy to see me in church, and afterwards I could score a good Sunday dinner and use the washing machine\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Denise at 22
 
 Denise Louie was a young woman I worked with, at an office job in the mid\-1970s\. She wasn’t a friend, but she didn’t annoy the hell out of me, and that’s rare at work, so I liked her\. She was Asian\-American, and bright, I remember, and funny, I assume — I don't like people who are never funny, so she must've made me laugh\.

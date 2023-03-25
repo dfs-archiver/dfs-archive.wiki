@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Upstairs neighbor
 
 My upstairs neighbor is the only person in the building that I talk to on a regular basis, not because we're buddies but because he's always on the balcony\. It's a tiny overhang, directly above the building's side door, and that's the door I always use, and when we see each other we say howdy\.

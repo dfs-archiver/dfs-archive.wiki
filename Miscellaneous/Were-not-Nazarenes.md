@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # We're not Nazarenes
 
 My family was white, incredibly and indelibly\. White like winter at the North Pole\. White like sort your laundry and use an expensive detergent\. Mom didn't make spaghetti — that was too exotic\. We ate white people food, did white people things, and lived in a white neighborhood\. All of Mom and Dad's friends were white\. Everyone on TV was white\. Everyone the history books was white, and everyone in my comic books was white\. We lived in a big city, so I sometimes saw different colors of people out the window of the car, but other than that it was an all\-white world for little\-kid me\.

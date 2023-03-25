@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Sure, I'll embarrass myself by posting this\.
 
 I'm old, I'm a widower, and I suppose I'm lonely, but I'm a grouch so it's confirmed that I'll be alone for the rest of my life\. No complaints about that, though\. I like me, and I'm generally happy hanging out with me — much happier hanging out with me than hanging out with almost anyone else, that's for damned sure\.

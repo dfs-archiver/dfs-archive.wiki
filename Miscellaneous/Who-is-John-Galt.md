@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Who is John Galt?
 
 My job was in the data processing center at a hospital, working crazy hours — on\-site around the clock from Friday night until Monday morning, and then a four\-day weekend every week\. There wasn’t much work to my work, though\. The primitive computers needed to be tended every few hours, but mostly I sat on my shiny hiney unless there was an error message or malfunction, or a tech support call from one of the nurses' stations\.

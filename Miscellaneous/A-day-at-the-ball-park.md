@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A day at the ball park
 
 As a kid I was nothing but strikeouts at bat and errors in right field, but I've always enjoyed baseball\. Been to hundreds of major and minor league games, everywhere I've lived, and now that's over\.

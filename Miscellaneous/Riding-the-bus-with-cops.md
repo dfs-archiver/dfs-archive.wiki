@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Riding the bus with cops
 
 There's a 7\-Eleven out the window on my homebound bus\. I've only seen it in passing, never set foot inside, but one afternoon it was boarded up and padlocked, and I was momentarily saddened at the loss of junk food and jobs in the neighborhood\.

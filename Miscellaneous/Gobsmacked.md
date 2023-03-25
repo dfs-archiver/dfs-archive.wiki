@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Gobsmacked
 
 > _**Something Blue \#5 of 5**_  

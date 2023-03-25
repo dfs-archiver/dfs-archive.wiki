@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Say something nice\.
 
 "Good morning\!" I'll say it at work, and sincerely mean it, but that's as far as it goes\. I'd really rather not have a ten\-minute conversation about your weekend or mine\. Your spawn had a play\-date with the neighbor's kids? You binge\-watched _The Sopranos_? That's nice, but I don't give a damn\. And let's be honest, you also don't give a damn what I did over the weekend, so let's just say "Good morning" and get on with the day\.

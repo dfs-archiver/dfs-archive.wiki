@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # This is a pep talk for myself, but you're welcome to listen in\.
 
 Thought, distilled into something physical, is art, and everyone ought to do it\. Visit a museum? Absolutely, and read a good book, watch a great play or movie, listen to well\-made music, soak it all in — but art isn't _only_ something we look at and admire and consume\. It's also what we _create\._

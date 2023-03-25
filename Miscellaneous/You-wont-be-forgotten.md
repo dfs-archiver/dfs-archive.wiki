@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # “You won't be forgotten\.”
 
 Doug Swanson was a kid who went to the same high school as me\. I never knew him, though\. Probably never spoke to him\. I didn’t speak much in high school, and anyway, there were thousands of students\. I only remember his name because he died\. Probably I would’ve forgotten even his name, if he hadn’t had the same first name as me\.

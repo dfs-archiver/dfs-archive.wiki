@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My dinner with Agnes
 
 > _**Something Blue \#3 of 5**_  

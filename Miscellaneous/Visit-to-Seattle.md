@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Visit to Seattle
 
 > This article is _ridiculously_ long — sorry about that — so I've broken it into three parts\. For those who'd rather avoid the quagmire, here's a TL/DR:  

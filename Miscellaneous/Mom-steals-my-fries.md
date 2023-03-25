@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Mom steals my fries
 
 There were five of us at the table — me and Mom, my sister Katrina, Katrina's friend Adelle, and my friend Leon\. The conversation between us was pleasant, but often interrupted by Mom, like this:

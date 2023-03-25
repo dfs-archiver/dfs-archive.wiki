@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The office flunky you're looking for
 
 Years and years ago, someone who'd read my _Pathetic Life_ zine offered me a job\. I worked for that man for five years, and I’d work for him again if he wasn’t dead\. _Thanks a lot, Bill\._

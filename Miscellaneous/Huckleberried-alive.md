@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Huckleberried alive
 
 It's time for the monthly movie with my brother Clay and his wife Karen, and this time with a long\-time friend, Leon\. We used to do it via the internet, but now it's live and in person\.

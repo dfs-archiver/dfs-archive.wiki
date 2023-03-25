@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Yvette and Bobby
 
 At school I was the boy who never spoke, the shy kid, and a target for taunting, which only made me quieter\. Our family’s church, though, was a fifteen\-minute drive from home, which meant that the kids in Sunday school and the midweek youth group didn’t know I was a loser weirdo\. I talked more there, made friends, even got in trouble sometimes for being a wise ass\. I passed for normal\.

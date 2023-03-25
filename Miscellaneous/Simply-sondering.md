@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Simply sondering
 
 We were in our early 20s, me and a friend who'd become a flatmate, and one memorable night we stood on our apartment's balcony, and looked at the freeway's traffic in the distance\. What we saw was nothing unusual\. You've seen it many times\. Uncountable thousands of vehicles, a river of white headlights going one direction, and red taillights going the other way\. You couldn't even distinguish individual taillights, just blurs and colors\.

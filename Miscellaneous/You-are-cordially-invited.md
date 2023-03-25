@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # You are cordially invited
 
 > _**Something Blue \#2 of 5**_  

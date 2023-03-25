@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Laziness learned from my father
 
 My dad's mantra was, "If you're going to do something, do it right\." Well, that was one of his mantras\. Dad had a thousand inspiration clichés, but that was the one that stuck with me the most\.

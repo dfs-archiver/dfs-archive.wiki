@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Being a woman
 
 On a bus ride, a COVID\-masked young woman sat opposite me in one of the sideways seats, holding her keys in her hand, but keys out, not keys in\. That's a defense strategy\. If she punches you, you get keys on the face, not a fist\. This was just an ordinary bus ride, though, with no particular danger\.

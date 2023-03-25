@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Community Automotive
 
 For the last week or so, my 20\-year\-old Chevy has been groaning a lot, and also it's two months past due for an oil change\. I dared myself to change the oil once and did it, and I can change a flat tire if it's absolutely necessary, but grease is gross on my knuckles, so it needed a mechanic\.

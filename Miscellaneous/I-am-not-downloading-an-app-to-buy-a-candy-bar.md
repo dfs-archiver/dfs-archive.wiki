@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # I am not downloading an app to buy a candy bar\.
 
 The email to all employees seemed so darn happy: "Our newly\-remodeled snack\-room is now open\! Stop by on your break\!" So far so good, and then the next sentence: "A vendor rep is on\-site to explain about downloading the app and setting up an account\."

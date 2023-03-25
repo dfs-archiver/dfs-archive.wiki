@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Science fiction double feature
 
 ♦ _[The Day of the Triffids](https://www.youtube.com/watch?v=8hVUuRAAF_s)_ \(1962\) is an old\-time science fiction movie that often played in San Francisco's revival theaters when I lived there\. I _love_ old\-time science fiction movies, but always avoided seeing _Triffids_ at the cinema, because it looked sorta stupid\. Watching it via streaming is free, though, so what the hell, I gave it an hour and a half yesterday\.

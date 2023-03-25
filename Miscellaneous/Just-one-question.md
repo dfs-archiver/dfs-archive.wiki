@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Just one question
 
 According to [Reuters](https://graphics.reuters.com/USA-ELECTION/RESULTS-LIVE-US/jbyprxelqpe/), these are the final results from the 2020 US Presidential election: Joe Biden received 81,283,786 votes \(51\.3%\), and Donald Trump received 74,222,552 votes \(46\.8%\)\.

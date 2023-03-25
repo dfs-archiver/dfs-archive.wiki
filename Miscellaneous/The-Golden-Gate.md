@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Golden Gate
 
 > **by Bruce Anderson**

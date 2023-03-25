@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The news on TV
 
 Visiting with an old friend, we ended up watching a stupid newscast on TV\. That's the only kind of newscast on TV, of course, and in watching for half an hour, the news was nowhere to be found\.

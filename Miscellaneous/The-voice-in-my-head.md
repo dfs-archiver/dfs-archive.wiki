@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The voice in my head
 
 I’m curious to compare the interior of my head to the interior of yours, so please step behind my eyes and between my ears for a few minutes\. Take a look around\. This is me\. Is it similar to what's your head?

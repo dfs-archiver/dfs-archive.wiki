@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Out of the Past \(1947\)
 
 Based on the novel _Build My Gallows High_, by [Geoffrey Homes](../Neverending Film Festival/NFF-009), _Out of the Past_ is a noir drama that's more fun than legally allowed\. It starts with a reptilian guy driving into a small town, and who's he looking for? Robert Mitchum, playing a mysterious man with a troubled past\.

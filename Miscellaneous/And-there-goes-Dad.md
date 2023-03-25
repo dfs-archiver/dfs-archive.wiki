@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # And there goes Dad\.
 
 28 years ago, I was completely out of touch with my family\. I'd been gone a long time, they didn’t know why I’d left, they didn’t know where I was, and that’s the way I wanted it\.

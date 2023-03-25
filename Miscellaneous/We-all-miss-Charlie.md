@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "We all miss Charlie\."
 
 When I was a young man, I liked young women\. Yes, I’m heterosexual\. I’ve grown much older, and most of my, let’s say, ‘daydreams’ have grown older, too\. I prefer fantasies that are at least remotely plausible, so the women on my mind usually have wrinkles\. But young women could catch my eye when I was young, and they still do\.

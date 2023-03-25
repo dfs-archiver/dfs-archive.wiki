@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Acme Amalgamated
 
 How dumb is my boss? She's not actually my boss, but she's been working there since the Eisenhower administration so she's my 'lead' — the person I'm supposed to go to _instead_ of my boss, if I have any questions about what I do\. Thankfully, I have few questions, but when I do, believe me, my lead is as dumb as an empty Coke can\.

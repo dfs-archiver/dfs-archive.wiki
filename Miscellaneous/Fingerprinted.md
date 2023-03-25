@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Fingerprinted
 
 So far, getting hired at the Post Office has been almost lickety\-split\. I filed an application via the web and attached my résumé, and a mere five weeks later they sent an email saying I'm "conditionally hired," pending background and fingerprint checks\.

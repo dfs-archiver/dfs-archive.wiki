@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Young's
 
 In almost six months of dining at [Mrs Rigby's](../Cranky Old Fart/COF-130) more often than an unemployed man should, I've come to love their food, service, and prices from ten years ago\. There's no air conditioning, so the place gets uncomfortably warm on sunny days, but other than that my only complaint is that they were closed today\.

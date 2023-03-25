@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # This blog is a zine\.
 
 > _**Write Your Own Words \#1**_

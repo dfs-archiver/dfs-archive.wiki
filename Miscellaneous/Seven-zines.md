@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Seven zines
 
 > _**Write Your Own Words \#2**_  

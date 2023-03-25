@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # “It doesn’t want to drop, huh?”
 
 Like a lot of cheap apartment buildings, mine has thin walls, so I can often hear my neighbors\. The bathrooms were built back\-to\-back, so some drywall and hollow space is all that separates my neighbor's john from mine\. If I’m in or near my bathroom, and my neighbor is in his, I can hear him taking a shower, or brushing his teeth\. Usually I leave the bathroom fan running, cuz it helps drown out any unwanted neighbor\-noise\.

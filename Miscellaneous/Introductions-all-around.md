@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Introductions all around
 
 > _**Company Culture \#3**_

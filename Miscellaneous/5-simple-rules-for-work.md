@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # 5 simple rules for work
 
 ① Always give the job my best effort, every day\.

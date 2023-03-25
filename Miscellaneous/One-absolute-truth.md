@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # One absolute truth
 
 You go through life, and it seems like you're always doing this and not doing that, even when you'd rather do that instead of this\. Maybe you go to school and maybe you don't, maybe you get married and have kids and maybe you don't\. Probably you work your ass off, but maybe you hitchhike to Hawaii and eat zenburgers on your surfboard\.

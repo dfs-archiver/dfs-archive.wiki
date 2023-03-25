@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Canceling the cable
 
 My wife recently died, and since she did most of the TV\-watching in our house, I decided to cancel the cable\. We're keeping Spectrum's internet service, just dropping the cable\.

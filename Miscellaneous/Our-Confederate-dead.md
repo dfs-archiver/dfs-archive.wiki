@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Our Confederate dead
 
 I've lived in the American South twice in my life, once [when I was a little kid](Were-not-Nazarenes), and again twenty years ago, when Stephanie and I moved to Kansas City, by mistake\.

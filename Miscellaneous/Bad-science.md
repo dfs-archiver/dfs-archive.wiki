@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bad science
 
 He studied to be a mechanical engineer, but Thomas Midgley Jr's great successes — and failures — came as a chemist\. It's been said that he may have killed more people accidentally than anyone else who ever lived\.

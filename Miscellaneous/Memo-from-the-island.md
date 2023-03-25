@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Memo from the island
 
 It's as if I’m on a very small island in a very, very large sea\. There's no dock where passing dinghies can tie up, because I don't want a dock\. There's no rowboat, because where would I row? ‘Civilization’? What’s that, but a bunch of people I don’t want to be around?

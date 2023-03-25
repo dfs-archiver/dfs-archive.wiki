@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # On the loading dock
 
 > _**Company Culture \#8**_

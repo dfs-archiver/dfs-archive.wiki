@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # How to not make friends
 
 In the kitchen there's a lightly\-padded chair, used by anyone who's cooking and doesn't want to leave the room, or if someone's in the john and you're waiting your turn \(weirdly, the door to the john is in the kitchen\)\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Henrietta
 
 A few days ago, the family of Henrietta Lacks [filed a lawsuit](https://archive.ph/B15QC) against Thermo Fisher Scientific\. Their lawyer says Thermo Fisher "shouldn't feel too alone because they're going to have a lot of company soon\."

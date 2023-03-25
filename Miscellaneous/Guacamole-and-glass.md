@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Guacamole and glass
 
 > Or, **"One fine morning**  

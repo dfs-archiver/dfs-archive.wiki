@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Two books I don't recommend
 
 On my first visit to the new \(almost twenty years old, but it's new to me\) and surprisingly ugly downtown Seattle library, I found _Small g_, by Patricia Highsmith\. She wrote _Strangers on a Train_ and _The Talented Mr Ripley_, both of which I adored, so I immediately bought the book \($2 from Friends of the Library\) and started reading it on my bus ride home\.

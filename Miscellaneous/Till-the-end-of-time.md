@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Till the end of time
 
 > _**another breakfast**_  

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Something Blue
 
 _Originally intended to be a novel, "Something Blue" stalled after the fifth chapter, but it works as a longish short story, I think\._

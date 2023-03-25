@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # But \.\.\. if the schools are closed, who's gonna beat me up?
 
 Closing schools and switching to 'distance learning' is probably bad for kids' education, but it's gotta be safer than trying to keep schools open during a pandemic\.

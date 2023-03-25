@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # 30 mph
 
 Riding the bus is inherently slower than driving, because the bus stops every few blocks to let riders on and off\. That's a 'slow' you grow accustomed to\. It's actually kinda zen, and if you're in a hurry you should've caught an earlier bus\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # \.\.\. like tears in rain
 
 When he died, some obituaries said that the actor Rutger Hauer [improvised his death speech](https://www.salon.com/2019/07/24/actor-rutger-hauer-who-improvised-his-iconic-blade-runner-monologue-dies-at-75/) in _Blade Runner_\. It was his most famous moment in his most famous performance, but the claim that it was improvised is horseshit\.

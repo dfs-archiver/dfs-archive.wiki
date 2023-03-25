@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bun Man
 
 My second job was at a McDonald's near the main entrance to a huge and very busy factory\. We had lunch rushes that were insane Mondays\-Fridays\.

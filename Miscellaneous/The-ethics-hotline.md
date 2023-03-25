@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The ethics hotline
 
 > _**Company Culture \#7**_

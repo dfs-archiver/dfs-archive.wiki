@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Vacuum cleaners
 
 In twenty years as a single man and then twenty years of marriage, I have purchased too many vacuum cleaners\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Infinite flies
 
 It was a hot summer day, and there were a lot of flies buzzing around at the building’s side door, where I usually enter and exit the apartment\. There are bushes on each side of the door, and a cement porch with no walls, and seriously, a swarm of flies — hundreds\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Baseball at my brother's house
 
 Clay and I are brothers, but not close\. He's very Christian\-Republican, while I'm neither and consider the words opposites\. And he lives so very far away in a suburb off the edge of the earth, where there's no bus service within miles\. It's a 90\-minute drive _if_ traffic is light\.

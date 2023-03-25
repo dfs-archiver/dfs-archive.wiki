@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # New hire
 
 Wednesday was my first day at Haugen & Dahl, and I'd already taken a [practice bus commute](../Cranky Old Fart/COF-280), so there were no surprises getting there\. I took a slightly early bus — didn't want to be late on my first day — which got me to the office on Millionaires' Island at about twenty minutes before 8:00\. The building was open, but the office was locked\.

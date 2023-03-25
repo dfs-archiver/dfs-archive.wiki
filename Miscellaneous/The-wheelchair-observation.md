@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The wheelchair observation
 
 At the bus station, an old bum rolled himself around in a wheelchair, and as he rolled past me and onward, I could see the lettering on the back of his chair\. It said, ALASKA AIRLINES, GATE ONLY, DO NOT REMOVE FROM TERMINAL\.

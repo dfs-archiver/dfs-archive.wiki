@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Long distance is the next best thing to not being there\.
 
 Sometimes I need a break from my family\. Like, from 1993\-2014, when they didn’t know where I was\.

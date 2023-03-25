@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "Briefly Noted"
 
 I like _The New Yorker_, and subscribe, and find about half of it excellent every week\. The other half is simply of no interest, or it's pretentious rot that I flip past and snicker at\. My favorite page for snickering is "Briefly Noted," where the magazine offers book reviews, one paragraph per book\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Murder on El Camino
 
 We'd been pals when we both worked at Macy's, but after I quit we lost that connection, and Stanley and I only hung out once or twice more\. The last time I saw him was the murder on El Camino, a story I never wrote in _Pathetic Life_\. I remembered it this morning, though, and the statute of limitations has passed, so now it can be told\.

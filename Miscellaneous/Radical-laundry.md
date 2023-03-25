@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Radical laundry
 
 > _Bad news update, a week later: It took me a while to notice, but there's a real problem with what's detailed below, and that's lint\._  

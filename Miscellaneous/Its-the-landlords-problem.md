@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # It's the landlord's problem\.
 
 A guy I know says you're a loser if you don't own a house\. He's a prick, obviously, but he's not the only one who says it\. Of course, owning makes better sense than renting for some people, but it's not a universal truth\.

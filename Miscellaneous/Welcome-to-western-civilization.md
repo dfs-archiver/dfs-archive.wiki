@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Welcome to western civilization\!
 
 Have you ever wondered why there's so much mental illness and suicide all around us? So many people who seem damaged, deluded, wounded, weary, discombobulated, or simply malfunctional? From everything arrayed against sanity in our society, I marvel that there isn't there _more_ mental illness and suicide\.

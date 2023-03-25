@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Stoner
 
 When I was young I read thousands of books, and had shelves of books on all my walls\. As I got older, the shelves got emptier, my attention span shorter\. Now I only read books that really grab me, which aren't many\. I'll browse through books at the library for an hour, check out five or six that seem interesting, and give up on all of them almost every time\. I'm old, and too busy writing dull prose to bother reading it\.

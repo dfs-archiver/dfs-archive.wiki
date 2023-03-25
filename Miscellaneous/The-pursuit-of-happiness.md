@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The pursuit of happiness
 
 For some people, I've heard, happiness comes from hard work, but I wouldn't know anything about that\. Some folks find happiness in helping others, and I respect that and give a little to United Way, which makes me momentarily happy, sure\. Money can't buy happiness, we're told, though it's better than being broke\.

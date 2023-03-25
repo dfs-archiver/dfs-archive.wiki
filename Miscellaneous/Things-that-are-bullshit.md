@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Things that are bullshit
 
 💩 Any holiday that's defined by a greeting card is bullshit\. Valentine's Day\. Mother's Day\. Father's Day\. These are 'holidays' brought to you by Hallmark, designed to sell greeting cards to people uncomfortable expressing their own emotions, and to keep restaurants so busy it's almost impossible to get a decent meal\. How about this instead? _If you have a sweetie, be sweet to him/her every day of the year\. If you appreciate your mom and/or dad, cut out the expensive middleman and tell your mom and/or dad that you appreciate them\._

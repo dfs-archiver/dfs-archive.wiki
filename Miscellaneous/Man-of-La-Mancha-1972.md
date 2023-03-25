@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Man of La Mancha \(1972\)
 
 I'm watching old movies once in a while with my brother, though we're socially distant so we only see each other on our screens\. Last week we saw [_Man of La Mancha_](https://www.amazon.com/gp/video/detail/B000W4SE0W/), which I'd always heard was good but somehow I'd never seen, and indeed it was quite good\.

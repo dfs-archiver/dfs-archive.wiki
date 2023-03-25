@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Can a fat guy survive the summer without air conditioning?
 
 Air conditioning is not a green technology\. It devours huge amounts of energy, and there's the laws of physics: To pump cool air into your house, the a/c pumps hot air into the world\.

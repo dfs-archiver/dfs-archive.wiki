@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Even if you're never been there, you've been there\.
 
 Always I've been a city boy, and everywhere I’ve lived there are mini\-malls and maxi\-malls where the same stores sell the same merchandise as anywhere else\. Also everywhere I’ve lived, luckily, there are still some ‘cool areas’ with unique and interesting shops and restaurants\.

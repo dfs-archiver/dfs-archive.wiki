@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Helpful hint for dieters
 
 My backstory, which is really more of a "butt story", is that I was a very fat man for many years\. I lost more weight than skinny people weigh, mostly through medically un\-advised means — one meal per day, usually a huge salad, or something non\-salad like weenies or hamburgers or Chinese food, but eaten with \(or mixed into\) an extra\-big salad\. I learned to like salads, and I still like salads\.

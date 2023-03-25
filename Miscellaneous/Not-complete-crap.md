@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Not complete crap
 
 I write and publish lots of crap on this site, but these are some pages I'm pleased with\.\.\.\.

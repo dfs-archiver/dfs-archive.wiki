@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Shudder
 
 _The Amusement Park_ is a lost\-but\-now\-found early film by George Romero, best known for _Night of the Living Dead_ and its zombified sequels\. I’m a moderate fan of Romero, and _The Amusement Park_ sounded interesting, but the only legal place to watch it is Shudder, a streaming channel that specializes in horror movies\.

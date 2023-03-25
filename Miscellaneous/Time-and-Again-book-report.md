@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Time and Again \(book report\)
 
 Jack Finney is one of my favorite dead writers\. He penned _The Body Snatchers_, before Hollywood filmed it and added _Invasion of_\. That's a good book, but my favorite by Finney is [_Time and Again\._](https://www.abebooks.com/servlet/SearchResults?an=finney&bi=s&bx=off&cm_sp=SearchF-_-Advtab1-_-Results&ds=20&kn=%22time%20and%20again%22&recentlyadded=all&sortby=17&sts=t)

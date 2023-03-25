@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Me and the man upstairs
 
 The doorbell rang, so my delivery of groceries was here\. I put a mask over my face, and stepped out onto the porch, where the delivery woman was putting down a few sacks of my stuff\. So far, so normal\. What wasn't normal was the man on the sidewalk, twenty feet away from us\. I'd never seen him before, and he was yelling\. At us\.

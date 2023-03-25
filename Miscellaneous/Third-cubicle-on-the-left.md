@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Third cubicle on the left
 
 > **_Something Blue \#1 of 5_**

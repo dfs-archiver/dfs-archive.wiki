@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Shower thoughts
 
 I don't take walks to burn calories or stay healthy, I take walks to get within walking distance of being smart\. When there's a problem to be solved, walking a ways while carrying a spiral\-ring notebook and a pen raises my IQ by fifty points\. I'll stop once or twice every block to write something down\. Whatever thoughts come along as I'm walking, might or might not solve the problem I was walking to solve, but it's likely worth writing down\. Even this half\-assed entry I'm typing — it's no PhD thesis but it's astute by my standards, and it started on a walk, as a scribbled one\-line note to myself\.

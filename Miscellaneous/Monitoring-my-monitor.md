@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Monitoring my monitor
 
 Most of the people at my work aren't at my work any more\. We're working remotely during the Great Pandemic of 2020, so this story takes place at work, but work is my living room\. I'm doing the mostly mindless data entry and doublecheck and manipulation that I do all day, barely thinking about it, because it's work and work is boring\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Coach
 
 > _**Company Culture \#6**_

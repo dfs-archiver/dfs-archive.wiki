@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Most peculiar, Mama
 
 The phone rang\. My grocery delivery was here\. I grabbed my giant wheelbarrow and rolled it out to the sidewalk\. Keeping a safe "social distance" — there's a pandemic, you may have heard — I stood on the grass, as the delivery woman started filling my wheelbarrow with groceries from the back of her car\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Chinese at the bus station
 
 In the early 1990s, when I was new to San Francisco, I worked at a survey company\. Yeah, I was one of those annoying voices who rang your phone to ask your opinion on different light bulbs or detergents\.

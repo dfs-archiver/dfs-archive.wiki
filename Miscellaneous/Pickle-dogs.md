@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Pickle dogs
 
 This is too trivial to write about, sorry, but it’s also the most — and perhaps the only — important achievement of my life: Lady or gentleman, I give you: **The pickle dog\.**

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # They / Them / Their
 
 At work, we're not allowed to alter our email signatures\. It's your name, your job title, and your phone number — no variations\.

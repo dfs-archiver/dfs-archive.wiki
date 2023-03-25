@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Hello neighbors\. You are loved\.
 
 I'm just another fat white schmuck walking to the dumpster, on a gray morning as winter approaches\. You wouldn't think about me at all if you saw me, but if you did you'd probably assume I'm grumpy\. That's my default setting, always visible on my face, and it's etched into my skin so even when I'm not particularly grumpy, the mirror still shouts that I'm grumpy\.

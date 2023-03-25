@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Getting your act together
 
 In my teens I thought I'd have my act together by my 20s, and in my 20s I thought I'd have my act together by my 30s, and so on\. Now I'm 62, and I've never had my act together\. I'm not in the process of getting my act together\. I'll never have my act together\.

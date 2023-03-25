@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # An old man babblesabout a newspaper
 
 Nobody's going to give a damn about this, and that's OK\. _Nobody giving a damn about things I give a damn about_ is what usually happens, and I don't much give a damn when it does\.

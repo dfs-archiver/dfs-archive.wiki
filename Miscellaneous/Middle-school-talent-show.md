@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Middle\-school talent show
 
 There's a woman who works at the same place I work, and she's not a friend, but she is someone I know and don’t actively dislike, which is a rarity\. She’s one of those outgoing extroverts who tells everything whether you ask or care or whether you don’t, so I've been made aware that she has a son, and that he's performing in a middle school talent show\.

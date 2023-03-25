@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "Happy girl\!"
 
 Stephanie and I spoke our own silly language, like annoying couples sometimes do\. There were a dozen phrases we'd say to each other that might have mystified anyone else, and one was simply, _“Happy girl\!”_ or _“Happy boy\!”_ Either of us might shout it out whenever we were having a good time, and the other would reply in kind\.

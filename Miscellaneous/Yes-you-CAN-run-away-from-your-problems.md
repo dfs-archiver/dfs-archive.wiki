@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Yes, you CAN run away from your problems\.
 
 When I was a kid, I skipped a lot of school, never did homework, rarely did my chores, didn't eat vegetables, and constantly ducked out of whatever I was supposed to be doing\. My parents and teachers and preachers and school counselors told me "You can't run away from your problems\." Yeah, well, says you\.

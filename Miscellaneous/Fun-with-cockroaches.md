@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Fun with cockroaches
 
 For many years, I lived with thousands and thousands of cockroaches, but I haven't seen one scurry across my counters in a long time, so this report is from memory, but also from certified expertise\.

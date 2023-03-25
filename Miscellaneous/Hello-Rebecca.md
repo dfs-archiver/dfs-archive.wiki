@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "Hello, Rebecca"
 
 Last night I dreamed about a woman I had a crush on many years ago\. I’ve rarely thought of her since, so the dream was a surprise\. _Hello, Rebecca\. Good to see you\. What have you been up to in the years since way back when, and what the hell are you doing in my dreams?_

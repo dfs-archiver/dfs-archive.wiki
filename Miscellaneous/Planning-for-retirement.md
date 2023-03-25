@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Planning for retirement
 
 I've been working for 46 years, at lots of different places, with a few weeks off now and then for vacations, or getting fired, or walking away from too much bullshit\. I'm 60\+, still working 40 hours a week\. I have some money in the bank, but that's just an accident from getting paid more than I spend, because I'm cheap\. It's not enough money to retire on, though, that's for sure\.

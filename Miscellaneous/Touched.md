@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Touched
 
 At\-risk shopping hours at Aldi, Tuesdays and Thursdays, 8:30\-9:30\. It's supposed to be just for seniors and the immunocompromised and anyone else who's at a higher danger from the coronavirus\. I'm sixty\-something and fat, so I figure I'm invited, and I'm there once weekly\.

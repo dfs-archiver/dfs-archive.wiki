@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "That's the fam," she said\.
 
 > A paragraph of background, for any newcomers:  

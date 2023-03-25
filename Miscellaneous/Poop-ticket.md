@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Poop ticket
 
 At a stop light in the middle of the night, I’ll always slow, look both ways, and if there’s no traffic I’ll run the red light\. This wasn’t the middle of the night, though\. It was 6:15 AM, the sun was up, and there was occasional cross\-traffic … but I had to poop, and soon, so I took a chance, looked both ways and ran the light\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bedbugs
 
 > I'm telling the whole story, in excruciating detail nobody asked for\. It was cathartic to write it, and I hope someone somewhere finds it helpful\. For those who don't want to wade through all the bedbuggery below, here's the condensed version:  

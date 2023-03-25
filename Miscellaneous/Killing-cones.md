@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Killing cones
 
 > or, **How to drive a bus \(part 7\)**  

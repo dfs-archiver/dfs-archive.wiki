@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Ah, to be young again
 
 Youth is wasted on the young, they say, and like most old people, I have regrets\. There are so many things I'd do different, smarter, if I could do it all again\. I regret jobs I should have quit sooner, people I lost contact with, a few people I should've contacted with a punch in the nose\. I regret women I shouldn't have dated, and a few I never mustered the courage to ask out — and I regret the latter lots more than the former\.

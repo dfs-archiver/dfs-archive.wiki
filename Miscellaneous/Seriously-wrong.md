@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Seriously wrong
 
 > **by Bruce Anderson**

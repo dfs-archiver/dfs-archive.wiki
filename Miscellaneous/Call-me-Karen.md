@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Call me Karen\.
 
 If you've been unplugged from all of American society for the past six or ten months, I'll inform you that there's been a flood of videos chronicling rants from entitled white women, and some entitled white men\. The general gist of these rants is that people, especially middle\-aged or older white people, seem to be furious about life's little annoyances\.

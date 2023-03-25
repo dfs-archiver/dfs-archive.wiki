@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Tweaker at the store
 
 Everything on my list is in my shopping cart, and I’m rolling toward the cash register\. It's the middle of the night, so there’s only one register open\. A horizontal aisle runs the width of the store past all the closed registers, and far in the distance by frozen foods, a woman walks toward me\.

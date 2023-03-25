@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Lollipop Guild
 
 > _**Company Culture \#2**_

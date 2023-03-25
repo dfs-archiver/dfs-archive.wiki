@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "So I changed my life\."
 
 _I didn't write this\. I found it in the comments section in a Reddit post from many years ago\. I don't know who the author is, and his or her account has been deleted, so I'll never know\. I'm re\-posting it without permission, because I believe it's worth reading, and it's more 'worth reading' than most of what I write:_

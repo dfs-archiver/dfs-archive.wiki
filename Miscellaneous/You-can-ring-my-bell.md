@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # You can ring my bell\.
 
 I'm an easy customer for grocery delivery\. Come before the scheduled time? I don't complain\. Come late? No worries, I'm here all day\. Bring grapes instead of grape tomatoes? Que sera sera\. Bring something I didn't order and can't eat? I give it to my neighbors\. I'm high\-risk, and some stranger shopping for me is almost literally saving my life, so I never complain about the little things, and I always tip $10, which is more than the store's website suggests\.

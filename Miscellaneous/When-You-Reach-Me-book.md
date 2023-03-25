@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # When You Reach Me \(book\)
 
 I'm an old fart, but still a kid inside, and I still like books aimed at kids\. My favorite is [_When You Reach Me_](https://www.abebooks.com/servlet/SearchResults?cm_sp=SearchF-_-topnav-_-Results&ds=20&kn=when%20you%20reach%20me&sts=t), by Rebecca Stead\. It's about a 6th\-grade girl whose best friend suddenly wants nothing to do with her, and it's about her first job at a sandwich shop, and about a weird homeless man she befriends, and her mom's chance to be a contestant on _The $20,000 Pyramid_ with Dick Clark\.

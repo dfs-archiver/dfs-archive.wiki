@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # I have no birthday\.
 
 _A group email to my family and few friends, which I intend to send a month before my next birthday:_

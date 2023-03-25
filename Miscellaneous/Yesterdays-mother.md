@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Yesterday's mother
 
 Dating back to when it was printed on paper and mailed with stamps, long\-time readers of this page know that seeing my mom is at least frustrating for me, often disastrous\. Well, she'd invited me to breakfast, and I'd put it off for as long as I could, but yesterday we went to breakfast, and… it was quite nice, except for the breakfast\.

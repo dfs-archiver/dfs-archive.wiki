@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Kansas City Confidential \(1952\)
 
 Film noir from the 1930s, '40s, and '50s is maybe my favorite movie genre, or at least it's my favorite genre tonight\. If noir is new to you, here's a very brief introduction: _noir_ means black in French; "film noir" was \(usually\) filmed in black\-and\-white with ample shadows and minimal budget, and deals in 'dark' themes — the corruption of ordinary people\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Mouse joust
 
 Once upon a time, the time being about 1992, I was living in a crappy rez hotel on Mission Street\. The building had roaches and drunks and addicts, and residents struggling up from the street, or toppling down again — all the same amenities offered at every rez hotel\.

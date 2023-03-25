@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Someone to vote for
 
 Come visit my lovely state of Wisconsin for a few minutes\. It's a beautiful place\. Great cheese\. Go Packers\.

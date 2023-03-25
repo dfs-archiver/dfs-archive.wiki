@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A security issue with Zoom
 
 When my brother asked me to download and install Zoom, the app's security lapses were already in the headlines, so I can't plead ignorance\. But what the hell, I'm a thousand miles away and I wanted to see my siblings and nieces and nephews in a _Brady Bunch_ format, so I installed Zoom on my laptop\.

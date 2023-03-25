@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "They're coming for your guns\!"
 
 Gun control means different things to different people, and it's an issue that pisses people off, so I'll explain where I stand before asking my question:

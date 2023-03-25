@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # 51 nights in Waco, Texas
 
 > _This article was published by the [Anderson Valley Advertiser](https://www.theava.com/archives/123702) in 1999, about events that took place six years before that\. It's still pertinent, I believe, because history repeats, especially when we let the bad guys get away with murder\._  

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Chopping onions without tears
 
 Cutting onions makes me weep like a teenaged girl watching _Titanic_, and has left me onion\-scented until tomorrow\. But I didn't like _Titanic_ and I don't like stinking and I _really_ don't like crying\.

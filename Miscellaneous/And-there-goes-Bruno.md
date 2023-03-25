@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # And there goes Bruno\.
 
 As an oddball kid at his school, Bruno was ostracized by the other kids\. They hated him because he read books, and he was smart, and he was big and fat\. This was a long time ago, when most American kids weren't yet overweight, so Bruno was ahead of his time\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # One fine day at the grocery store
 
 Usually I go grocery shopping before the sun comes up, when dumbasses don't yet crowd the aisles\. I was perilously low on pickles and ice cream, though, so there I was at 2:00 in the afternoon\.

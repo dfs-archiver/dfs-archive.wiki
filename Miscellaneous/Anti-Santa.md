@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Anti\-Santa
 
 The bus was driven by an old white man with a big white beard\. He looked like Santa Claus, but he was Santa's opposite\.

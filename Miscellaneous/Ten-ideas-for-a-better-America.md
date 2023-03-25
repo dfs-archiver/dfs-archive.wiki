@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Ten ideas for a better America
 
 _Ten good ideas, I think, but if I'm wrong or bonkers, please tell me why:_

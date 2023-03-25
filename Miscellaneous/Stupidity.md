@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Stupidity
 
 I try not to judge people on the basis of age, appearance, body size, disability, education, ethnicity, gender, income, nationality, nose rings, race, religion, or sexual orientation\. I don’t have much patience for stupidity, though — especially stubborn, _intentional_ stupidity that stands opposed to facts, reason, and science\.

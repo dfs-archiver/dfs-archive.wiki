@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Invasion of the Body Snatchers
 
 > **\(1956 and 1978\)**

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Grey Rabbit
 
 As with many mistakes in life and a few smart moves, this story starts with a girl\. Shari was her name, or it might have been Sharri\. All my life has happened since then, so I'm not sure about the spelling, but I could still draw a map of the freckles on her face\.

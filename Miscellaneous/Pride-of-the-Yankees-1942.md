@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Pride of the Yankees \(1942\)
 
 Me and my brother Clay have movie nights once a month, but we squeezed in an extra movie for Memorial Day: _Pride of the Yankees_, the 1942 biopic of Lou Gehrig\. Clay said it’s a classic, and I vaguely remembered seeing this movie on TV when I was a kid\.

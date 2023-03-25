@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Gus and Stan
 
 There weren’t many friends in my childhood\. Most of the other kids didn’t seem to see me, and the few who did didn’t like me, and that’s OK\. The feeling was mutual\.

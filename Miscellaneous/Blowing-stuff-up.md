@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Blowing stuff up
 
 **_How to Blow Up a Pipeline_**, by Andreas Malm

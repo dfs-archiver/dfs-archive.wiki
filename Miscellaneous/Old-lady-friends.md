@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Old lady\-friends
 
 I’m planning another trip to my ancestral homeland in Seattle\. Taking into account everything that went wrong when [I visited in 2019](The-family), I want this visit to be different\.

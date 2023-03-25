@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # I finally got Beaned
 
 I've known numerous people who were and are fanatical about Rowan Atkinson and _Mr Bean_, but nah\. Friends tell me the show is so damn good\. People at work have posters of Bean making silly faces in their offices\. My wacky neighbor does brief Bean impersonations sometimes, which are profoundly unfunny\. I think it's that annoying neighbor who's kept me from watching _Mr Bean\._

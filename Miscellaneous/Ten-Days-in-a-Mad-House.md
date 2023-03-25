@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Ten Days in a Mad\-House
 
 Probably, you've heard of Nellie Bly\. She worked as a reporter, before there were many lady reporters\. Her most famous scoop was going undercover at an insane asylum, exposing horrendous mistreatment there\. Writing for the _New York World_, her coverage was shocking, and this book collects those articles\.

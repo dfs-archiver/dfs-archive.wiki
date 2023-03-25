@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Secret words
 
 > _On Tuesday I was buried_  

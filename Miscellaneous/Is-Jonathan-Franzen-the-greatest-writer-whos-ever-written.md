@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Is Jonathan Franzen the greatest writer who's ever written?
 
 Jonathan Franzen can kiss my ass while I’m passing gas, but I mean no disrespect to the man or his work\.

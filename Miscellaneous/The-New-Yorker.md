@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The New Yorker
 
 In _The New Yorker_ I'm reading, there’s an article about a restaurant owner, and how COVID shut down his business, but now he’s reopening … his 19 restaurants\. Toward the end of the piece, we learn he’s also the Chairman of New York City’s Economic Development Corporation, a city bureaucracy\.

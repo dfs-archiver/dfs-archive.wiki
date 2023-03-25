@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Daily Drama Queen
 
 _This is an old entry, written long ago but never posted, so here it is with a disclaimer: It's not a feel\-good story, and includes no Christmas spirit, which is why I'm posting it on Christmas\._

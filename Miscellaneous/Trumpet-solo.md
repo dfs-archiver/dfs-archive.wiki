@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Trumpet solo
 
 One afternoon in the 1980s, I was at my parents' house for something\. Dad wasn't there, and I wasn't hungry, but Mom insisted on making a sandwich for me\. When Mom insists it's easier not to argue, and anyway, she can't hardly cook, but she sandwiches really good\.

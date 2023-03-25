@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Cranky Old Fart
 
 > _formerly 'Leftovers & Links'_  

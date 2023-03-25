@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The ten\-minute tax
 
 It was early and I wanted to sleep a little longer, but I needed to pee\. My bedroom piss\-pot was close to being full, so instead of risking overflow I walked to the actual toilet\. Between me and the piss\-pot with plumbing, Robert was cooking his breakfast in the kitchen\.

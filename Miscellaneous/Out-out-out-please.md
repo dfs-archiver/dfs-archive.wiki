@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # "Out out out, please\."
 
 "Hey, put that crap away\. No smoking fentanyl on the bus\." The driver was a black man, with very sparse gray hair, and very little patience for drug abuse\.

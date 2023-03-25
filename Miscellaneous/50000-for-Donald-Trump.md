@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # $50,000 for Donald Trump
 
 At the life insurance company where I work, I'm processing newly\-purchased policies\. I've been at this job for years, but I've never seen anything quite like this before:

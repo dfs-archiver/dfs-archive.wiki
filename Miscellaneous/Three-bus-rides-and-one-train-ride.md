@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Three bus rides, and one train ride
 
 At a quiet residential corner, a young man stood on the curb offering his favorite obscene gesture on each hand to all passing vehicles\. It's my favorite gesture, too, so I appreciated him holding it extra long for all the bus's passengers as we slowly rolled past\.

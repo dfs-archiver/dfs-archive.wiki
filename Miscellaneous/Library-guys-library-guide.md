@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Library guy's library guide
 
 When you're looking for a library, _real_ libraries and Little Free Libraries are commingled in [Google's search results](https://www.google.com/search?client=firefox-b-1-d&q=libraries+near+me)\. That's stupid, ain't it? It's fun to browse at a Little Free Library, the small box of books that a few good citizens keep in their front yard, but you can't walk around and sit down inside a Little Free Library\. Can't ask a little\-free\-librarian for help finding something\. Can't reserve a book\.

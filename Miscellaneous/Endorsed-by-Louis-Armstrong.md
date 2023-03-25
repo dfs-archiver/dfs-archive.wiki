@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Endorsed by Louis Armstrong
 
 It was more than an hour, less than two hours, but time stood still like my bowels\. I sat there, grunting and grunting and getting nothing; then grunting some more, even prying at it with my fingers\. I stood up and did deep\-knee bends and touch\-my\-toes exercises to see if I could rattle anything loose\. I danced a miserable Twist alone in the stall\. Nada\.

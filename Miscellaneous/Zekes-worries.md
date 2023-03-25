@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Zeke's worries
 
 > _**Company Culture \#4**_

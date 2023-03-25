@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Actually, you DO want to give me your Social Security number\.
 
 > It's always smart to refuse to give anyone your Social Security number\. I almost never tell anyone mine\. Leave that line blank on the form\. Hang up the phone when someone asks for your Social Security number\. Definitely\.  

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Less of me
 
 For as long as I can remember, I was a tubby kid, flabbier than my “chart weight,” and teased for it by the other kids\. I didn’t become truly enormous, though, until my late 20s, after a long\-time girlfriend dumped me\. Without her, it was cheesecake instead of delicious blowjobs, and when it left me unsatisfied, I’d have a second cheesecake\. Not a second _slice_, a second cheesecake\.

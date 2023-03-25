@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Hank Williams with wheat toast and coffee, please\.
 
 [Mrs Rigby's](../Cranky Old Fart/COF-130) was closed for Memorial Day, but I'd heard about another cheapish place for breakfast, verified that they'd be open, and thought I could beat the rush by being there when they unlocked the doors on a holiday\.

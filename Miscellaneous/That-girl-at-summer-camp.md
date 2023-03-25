@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # That girl at summer camp
 
 My parents sent me to summer camp every year\. It was usually a week, sometimes two weeks, and I never once said, "Can I go to summer camp, can I please?," so I think they enjoyed the week without me more than I enjoyed summer camp\. Most years, anyway\.

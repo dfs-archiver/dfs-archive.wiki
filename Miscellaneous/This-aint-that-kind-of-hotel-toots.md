@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # “This ain’t that kind of hotel, toots\.”
 
 Toward the end of my sentence in Seattle, I lived in a dilapidated house near the University, run by a slumlord, where every tenant rented a room and we all shared the kitchen\. I was in my 30s by then, so clearly a loser to be living in what was basically student & stoner housing, but it was surprisingly quiet, and three blocks from a repertory cinema that showed a different old\-time double feature every day\. _Excellent\!_

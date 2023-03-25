@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Memo to Management
 
 _This was going to be a letter to management at the place where I work, but while I was writing it, they announced my layoff\. So I won’t bother sending this to anyone there, but it’s applicable everyplace I’ve ever worked\._

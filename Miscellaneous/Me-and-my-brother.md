@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Me and my brother
 
 When we were kids my brother and I were closer than most friends, and I didn't have many friends so that meant a lot to me\. Me and my bro went to ball games, we joked around, we did all sorts of things together, and we talked about anything, everything\.

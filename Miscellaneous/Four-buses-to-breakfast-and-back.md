@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Four buses to breakfast and back
 
 Healthy food is what I've been eating lately, but there's a limit to how much 'healthy' a fat man can stand\. Breakfast at Mrs Rigby's popped into my mind and wouldn't go away, and the first step is 200 steps to the bus stop, down the street from my house\.

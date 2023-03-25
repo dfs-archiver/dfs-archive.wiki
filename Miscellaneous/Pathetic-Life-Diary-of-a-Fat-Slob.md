@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Pathetic Life: Diary of a Fat Slob
 
 _My name is Doug Holland, and I'm a fat balding old fart with chronic bad breath, precious few friends, barely the funds to hover a week from homelessness, a lot of disgusting habits, a wardrobe that's utterly unstylish, a routine that's very very routine, and a job that's menial, temporary and not worth mentioning\. So now you know, I'm someone you're glad you never met, writing a diary you'll probably wish you weren't reading\. Yes, the pleasure is all mine\._

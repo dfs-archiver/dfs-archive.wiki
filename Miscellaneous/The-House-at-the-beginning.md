@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The House, at the beginning
 
 Having a bunch of friends and strangers live together is a great way to save money, and like a lot of people, that's what I did, for years\. Loads of happy memories came from sharing The House, which is what we eventually called it, though it started in my studio apartment\.

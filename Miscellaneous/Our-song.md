@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Our song
 
 It was the 1980s, and we were in an expensive night club with a DJ and dizzying lights and too many people\. "No Smoking" wasn't yet a thing, and tobacco stink was stinging my eyes\. Me being me, I should've been grumpy and looking for the door, but instead I was having a wonderful time, dancing with April, my first serious girlfriend\. She was more serious to me, though, than I was to her\.

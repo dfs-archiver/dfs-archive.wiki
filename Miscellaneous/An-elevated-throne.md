@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # An elevated throne
 
 I bought this plastic [toilet seat riser](https://www.amazon.com/HealthSmart-Portable-Elevated-Raised-Toilet/dp/B0009STN4W/) six years ago, when my wife was having health and motility issues, and finding it difficult to get up off the toilet\. Sitting five inches higher, she could stand up off the toilet without having me help hoist her\.

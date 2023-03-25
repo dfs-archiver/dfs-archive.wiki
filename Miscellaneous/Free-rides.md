@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Free rides
 
 Metro Transit is the bus system here\. It runs in and around Seattle, all over King County, with reasonably reliable service\. You can take Metro to most places that aren't farmland\.

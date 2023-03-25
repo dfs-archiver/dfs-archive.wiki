@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # You don't want cops as neighbors\.
 
 "We'll be so safe, with a police station literally across the street\." That's what we thought, but here's a helpful hint from experience\. Even if you're a straight\-arrow who never breaks the law and wouldn't dream of stepping into the street after the "Don't Walk" sign starts flashing, you should think twice before becoming neighbors to the police department\.

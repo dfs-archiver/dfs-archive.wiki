@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Long goodbyes
 
 Mr Lebowitz was the oldest man on Earth, and his wife was just as decrepit\. They were our next\-door neighbors, at the house where I grew up\. They had kids, I’d heard, but their children were adults, and had moved away long before my parents bought our house\. Always in my memory, it was just Mr and Mrs Lebowitz next door, and they were ancient even when I was 5\.

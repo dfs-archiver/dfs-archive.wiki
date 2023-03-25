@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Cancer got me this job\.
 
 > _**Company Culture \#1**_

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # No Christmas, 2022
 
 After three days homebound due to the ice, I emerged from the shared house on Saturday morning the 24th\. It was 50°, and most of the ice had already been rained away\. Winter comes to Seattle sometimes, but never stays long\.

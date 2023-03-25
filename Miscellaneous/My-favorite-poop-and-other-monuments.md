@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My favorite poop, and other monuments
 
 I’ve previously mentioned that when we lived in Kansas City, my wife and I found a monument to “[our Confederate dead](Our-Confederate-dead)\.” Missouri had been a Civil War battleground, so we shouldn’t have been surprised, but surprised we were, and un\-delighted\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The shared shelf
 
 I've lived my life in apartment buildings, and expect to die in one, since there's no way to even plausibly daydream about owning a house in America\. Inside my apartment building, in the corner of the front lobby where everyone's mailbox is, there's the shared shelf\. It has no marking or sign, but that's where you can leave or take anything at all\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Pills
 
 > _For easier reading, I've written this using ordinary terminology, but I bristle at some of the common terms and phrases, so here's a brief debunking:_  

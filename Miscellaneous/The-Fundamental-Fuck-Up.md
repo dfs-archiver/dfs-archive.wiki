@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Fundamental Fuck\-Up
 
 > _**Company Culture \#10**_

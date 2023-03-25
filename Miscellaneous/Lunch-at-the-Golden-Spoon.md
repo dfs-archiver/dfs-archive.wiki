@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Lunch at the Golden Spoon
 
 For most of my life I've been fat, but in the 2010s I finally went on a seven\-year diet and slimmed down\. Then came the pandemic and being at home 24/7, and I got fat again\.

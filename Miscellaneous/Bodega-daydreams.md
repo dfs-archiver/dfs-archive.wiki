@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bodega daydreams
 
 Coupla miles from my boarding house, there's a cheap bodega where I shop twice weekly\. They have good prices on produce, plus a random assortment of canned goods and strange surprises\. It's Ling's Market, run by an Asian family, but it's gotta be a bodega cuz they sell those creepy\-looking candles with pictures of Jesus or Mary looking miserable\.

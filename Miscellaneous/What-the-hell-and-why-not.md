@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # What the hell and why not?
 
 On a rainy day a few months back, I came out of the bodega carrying a sack of groceries, and walked a wet block to my bus stop\. There's a new café there, too upscale for that semi\-slummy neighborhood, and inside gents wore neckties and ladies wore dresses as they ate overpriced slop\. In the window was a sign you've seen many times, many places: "Please do not give to panhandlers\."

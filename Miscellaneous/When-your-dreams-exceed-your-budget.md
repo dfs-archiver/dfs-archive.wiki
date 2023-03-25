@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # When your dreams exceed your budget
 
 I'll preface this by saying that it happened a long time ago, and many of the variables I'm about to mention have undoubtedly changed\. I wouldn't do it again at my age, and I'm not saying anyone else should do what I did\. It was probably pretty damned stupid\. Parental guidance is advised\.

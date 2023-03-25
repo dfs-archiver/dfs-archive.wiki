@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Privacy
 
 I want an internet free from invasive ads and online tracking, but this site runs on Google\-owned software, so it’s tracking you across the internet like most other websites\. I apologize for that\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # How it all ends
 
 Before telling what happened yesterday, it must be acknowledged that I'm an ass and what I did only hurts myself\. You don't need to scold me; I've already scolded myself\.

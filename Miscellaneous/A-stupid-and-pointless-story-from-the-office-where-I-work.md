@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A stupid and pointless story from the office where I work
 
 Setting: An insurance company\.

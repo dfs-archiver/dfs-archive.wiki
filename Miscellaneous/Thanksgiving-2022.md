@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Thanksgiving, 2022
 
 > **with special guest star**  

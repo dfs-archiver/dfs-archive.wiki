@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The last rites
 
 I'm an atheist\. My wife was an atheist too, with occasional lapses\. She had serious medical issues, and twice when she was hospitalized she met with a chaplain\. I was with her for both sessions, at her request\.

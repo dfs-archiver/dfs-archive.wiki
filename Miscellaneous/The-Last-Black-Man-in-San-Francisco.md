@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Last Black Man in San Francisco
 
 Usually I write movie reviews in batches of seven, but this one can't wait\. Saw it tonight, and liked it so much I stayed in my recliner for a second showing\. There'll be another showing tomorrow morning\.

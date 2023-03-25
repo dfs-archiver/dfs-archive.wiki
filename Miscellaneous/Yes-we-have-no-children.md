@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Yes, we have no children\.
 
 Maybe it's too long being locked up by COVID concerns, but lately I'm especially enjoying looking out the window\. The view isn't worthy of a post card, but it's pleasant\. I can see a slice of the weather, and a half\-block stretch of street and sidewalks, and all the cars parked along that stretch of the street\.

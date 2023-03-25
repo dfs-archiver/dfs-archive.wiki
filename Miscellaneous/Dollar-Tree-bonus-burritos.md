@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Dollar Tree bonus burritos
 
 > _Of course, this is only about my local Dollar Tree store, and probably or perhaps not true of retail in general, or dollar stores everywhere\. Or maybe it is\. I didn't work retail for long, and it's been a lot of years, but it was purgatory\._

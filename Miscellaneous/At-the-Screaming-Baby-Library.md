@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # At the Screaming Baby Library
 
 There were a dozen people on the bus before I stepped up and tapped my card, and the driver was laughing\. He was a youngish white man wearing shorts, exposing his pale, hairless legs\. Ordinarily I wouldn't notice or describe a man's legs, but the legs were what one of the passengers was joking about\.

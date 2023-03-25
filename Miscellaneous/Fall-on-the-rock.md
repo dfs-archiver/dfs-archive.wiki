@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Fall on the rock
 
 My grandfathers were both dead before I was born, but my grandmothers lived 90\+ years each, and I knew them well\. To avoid confusion, we called my mom’s mom ‘Grandma G’ and my dad’s mom ‘Grandma H’, the initials of their last names\.

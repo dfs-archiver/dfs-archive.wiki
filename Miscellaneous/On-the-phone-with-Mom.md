@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # On the phone with Mom
 
 Yesterday I called my mother on the phone, like I do once or twice a month \(once more often than twice, to be honest\)\. She promptly mentioned that someone I’d vaguely known many years ago was in the hospital, and is expected to die there\. News of who’s sick or dying or dead is ordinary chit\-chat for Mom, and for old folks everywhere, of which I’m one\.

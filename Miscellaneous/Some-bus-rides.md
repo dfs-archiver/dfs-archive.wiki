@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Some bus rides
 
 On busier Metro routes, they use bendy\-buses that seat twice as many passengers as a regular bus, because they're extra long\. They're almost like two buses, connected by a bending accordian\-style platform\.

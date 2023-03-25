@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Rhymes with eyes
 
 My brothers and sisters and I were sent to private schools when my dad had a good income, and public schools when he didn’t, so I saw the failings and cruelty of both\. Teachers taught me to read and write, and for that I’ll be grateful til cremation day\. Other than that, though, the bulk of my 11½ years of education was a waste of time, and often a horror\.

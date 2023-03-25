@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Good luck
 
 Don't get me wrong — many things suck, many people are stupid, our leaders are generally crooks and/or imbeciles, and there's never any shortage of things to complain about\. Once in a while, though, I like to slap myself in the face and remember that I’ve been far, far luckier in life than I’ve deserved\.

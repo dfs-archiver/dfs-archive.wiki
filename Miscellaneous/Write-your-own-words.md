@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Write your own words
 
 > **_Zines & blogs_**

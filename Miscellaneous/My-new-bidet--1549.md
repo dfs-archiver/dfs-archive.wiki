@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My new bidet — $15\.49
 
 A bidet is the new way to tidy up after using the toilet — a blast of water instead of the post\-poop wipe most of us are familiar with\. I didn't want to mess with wrenches and plumbing, and I didn't want to spend serious money, so I bought this [hand\-held squeeze\-bidet](https://www.amazon.com/gp/product/B081V88Z7Q/)\.

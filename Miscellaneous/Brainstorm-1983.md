@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Brainstorm \(1983\)
 
 I saw _Brainstorm_ when it first came out — 1983, says IMDB\. I remembered thinking it was borderline terrific, so I decided to stream it last night, to see whether time had diminished it\. I'd forgotten most of the movie's plot points, so it seemed fresh to me, and it's still borderline terrific\.

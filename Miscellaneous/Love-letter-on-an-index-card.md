@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Love letter on an index card
 
 My wife had hundreds of books, and most were given to Goodwill after she died\. I kept a short shelf of her favorites, the books she re\-read over and over — the _Game of Thrones_ books by George R R Martin, everything by Jane Austen, and a few by Kurt Vonnegut\.

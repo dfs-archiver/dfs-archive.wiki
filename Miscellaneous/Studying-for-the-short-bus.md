@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Studying for the short bus
 
 > **or, How to drive a bus \(part 2\)**  

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The rules of riding the bus
 
 An old white guy was running toward the bus, looking like he was about to die from the running\. Mouth open and panting like a dog, gray hair flopping every direction, he was waving to get the driver's attention\. As if anyone could fail to notice death on the run and wearing plaid\.

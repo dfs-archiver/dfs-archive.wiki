@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # That magnificent deuce
 
 On Friday morning, I had a bowel movement, plopping two small pieces, and one longer but not extraordinarily long piece\. I rinsed my butt with the bidet, flushed, washed my hands, and walked away\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # News without nonsense
 
 Until the turn of the 20th Century, most newspapers intentionally mingled fact and opinion in their reports, pushing a political agenda, like Fox News today\. Gradually, newspapers figured out that they could sell more ads and attract more readers if they tried a newfangled concept we now call ‘objective journalism’ — trying to present the news fairly, without taking sides\.

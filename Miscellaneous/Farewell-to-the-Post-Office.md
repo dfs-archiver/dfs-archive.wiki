@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Farewell to the Post Office
 
 > The Post Office  

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # This is the stupidest thing I've seen since yesterday\.
 
 More than _5,000,000 people_ have watched this video\. It's two and a half minutes of authoritative instructions for folding a fitted sheet into a neat, compact rectangle\.

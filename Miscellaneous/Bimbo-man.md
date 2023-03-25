@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bimbo man
 
 I’ll admit, I was a little high — residue from an edible I’d edibled that morning, but it was three\-ish in the afternoon and I was 98% levelheaded, walking the neighborhood like I do every day unless it rains or snows or I just don’t wanna\.

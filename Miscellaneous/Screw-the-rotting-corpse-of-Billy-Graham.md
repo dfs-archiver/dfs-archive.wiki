@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Screw the rotting corpse of Billy Graham\.
 
 Billy Graham wasn’t a charlatan\. His accounting was open to public scrutiny, he was never caught with a prostitute, he didn’t lead a lavish life, and he never built an amusement park for the Lord\. Graham's revival meetings were among the first public functions in the South where seating was not segregated by race\. I’m not a Christian, but I think Billy Graham was\.

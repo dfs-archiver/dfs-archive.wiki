@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Pumping gas
 
 A year and a half ago, in the local subReddit for my city, I wrote a complaint:

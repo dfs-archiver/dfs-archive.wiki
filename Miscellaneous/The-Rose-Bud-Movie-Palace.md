@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Rose Bud Movie Palace
 
 It was hardly a “movie palace”, but that’s what it was called — the Rose Bud Movie Palace\.

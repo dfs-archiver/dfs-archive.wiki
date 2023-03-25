@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My brother, and my other brother
 
 Today's story takes place a few years ago, in 2018\. I'd been mostly estranged from my immediate family for years, but several of them were vacationing nearby, specifically to see me and my wife\. It wasn't my idea, but Stephanie and I had agreed to it\.

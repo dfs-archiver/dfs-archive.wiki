@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Corporations are a problem we can solve\.
 
 In a democracy, the people should be in charge\. In America, we the people are _not_ in charge\. The corporations are in charge\.

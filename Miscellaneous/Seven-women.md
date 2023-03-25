@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Seven women
 
 Men in my family don’t live long lives, and I’m already older than my dad and my brother when they shuffled off this mortal coil\. For now I'm in reasonably good health, but I'm a crusty old fart and eventually that's going to prove fatal, so it's time to put my affairs in order\.

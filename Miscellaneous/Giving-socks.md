@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Giving socks
 
 I read an article months ago that said homeless people greatly appreciate socks\. Their shoes might have holes, so their socks get wet, an invitation to disease, or their socks just rip and wear away…

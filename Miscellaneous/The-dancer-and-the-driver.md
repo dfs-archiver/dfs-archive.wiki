@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The dancer and the driver
 
 At the bus stop, a scruffy\-looking white man was skywalking toward me — trying to tap dance but slightly stumbling every few steps\. I assessed him not a danger, just Gene Kelly on drugs, so I didn't step away, and after a few twirls his dance brought him to my proximity\.

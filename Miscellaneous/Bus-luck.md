@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Bus luck
 
 On the \#120 southbound to Burien, a young and too skinny white guy sat in the sideways seats ahead of me\. An unlit cigarette was wedged in his lips, and he was mumbling to himself with a lot of yo mommas\. _Something something yo momma_, and then a bit of silence and then _Something something else yo momma\._

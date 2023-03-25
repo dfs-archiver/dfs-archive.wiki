@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # You may tell yourself, this is not my beautiful house\.
 
 I awoke in an unlit, unfamiliar room, lying on the couch in a house I didn't know\. I was alone, and the house was dark and seemed unoccupied, except for me\. I didn't know where I was but I didn't want to be there\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Free cannoli and cheesecake
 
 We were eating in Stephanie's favorite Italian restaurant\. We had a window table, best seat in the house, and Steph was seated facing outside, so other than my face, her view must've been picture\-perfect\.

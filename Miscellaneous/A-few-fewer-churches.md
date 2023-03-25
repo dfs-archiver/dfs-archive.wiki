@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # A few fewer churches
 
 My family went to church on Sunday mornings, and Sunday evenings, and Wednesday evenings, and on some holidays, and any other day Mom or Dad had a Jesus jones\. Our vacations were in a tent, everybody into the station wagon, but even when we were camping, my parents always found a church on Sundays\. Little\-kid me would mutter under his little\-kid breath, _Jesus, even on vacation, always Jesus\._

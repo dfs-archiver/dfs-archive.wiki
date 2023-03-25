@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Company Culture
 
 > _**The life and death of a pretty good place to work**_

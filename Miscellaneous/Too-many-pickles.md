@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Too many pickles
 
 This apartment has a garbage disposal in the sink, but it hasn’t worked in years\. When food goes bad, I don’t want to chuck it in the trash cuz that would stink and attract flies and bugs and such, so I routinely flush bad food down that toilet\. This works fine for moldy soup and noodley leftovers\. For bigger things like rotting fish fillets or forgotten hamburgers, I chop 'em up before flushing them away\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Life advice from a high school dropout
 
 The other day, I had a Skype conversation with my niece's daughter\. She's a smart kid but bored silly with high school\. Her parents want her to go to college, but she's pretty sure she has no interest in that\.

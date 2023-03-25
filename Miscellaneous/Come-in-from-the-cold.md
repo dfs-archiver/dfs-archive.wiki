@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Come in from the cold\.
 
 When it rains or snows, you might not even know it unless you glance out the window\. In a car, you simply turn on the wipers\. Caught outside in a downpour, you button up, open an umbrella, and quicken your pace toward home\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Tidying up, just in case
 
 It's been four years since my wife died\. I don't write about her much any more, because most of it's already been said, several times\.

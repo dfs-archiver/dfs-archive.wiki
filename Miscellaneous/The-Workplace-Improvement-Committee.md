@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Workplace Improvement Committee
 
 At my job, I’ve long been part of a workplace improvement committee\. It's a nice idea — workers and management types sit around the same table \(lately it's been a 'virtual' table\) and brainstorm ideas for improving efficiency — but it's about 80% bullshit\. Management runs the meetings, and most of my ideas are shot down\. It's easier than working, though, and participating makes me look good\. And before the coronavirus sent everyone home, they served really good pastries\.

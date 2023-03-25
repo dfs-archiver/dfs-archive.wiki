@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Van dreaming
 
 My apartment is a mess of things on the floor and things on shelves and things on the walls\. Too many things, really\. The stains in the toilet would gross you out, but that's OK — you're not invited and _I_ don't mind the stains\. I'm a slob, but if I spent a few days \(I'll never spend\) cleaning it up, you'd say this is an ordinary apartment, same as you'd find anywhere in the modern world\.

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Pastor Bill and the Chirping Birds
 
 There will be no sex, no drugs, and very little rock’n’roll today\. Instead we’re going to discuss the intricacies of denominational doctrine in a Christian church, and it might be less interesting than it sounds\. _Please be seated\._

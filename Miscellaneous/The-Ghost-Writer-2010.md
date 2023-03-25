@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Ghost Writer \(2010\)
 
 Deep in my movie\-streaming watch\-list, I found _The Ghost Writer_ \(2010\)\. To my recollection I'd never heard of it\. I don't remember adding it to my list\. Someone must've recommended it to me, and it must've been someone I like and respect, cuz I ignore recommendations from people I _don't_ like and respect\.

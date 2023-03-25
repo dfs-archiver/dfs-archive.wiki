@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The Last Starfighter, and six more movies
 
 _Dirty Work_ \(1998\)

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Collapse, and six more movies
 
 I'm currently rewatching all the movies I remember fondly from the 1970s, '80s, '90s, 2000s, and '10s, and also and always anything else that's smart, subversive, and/or simply strange in a good way\. Anything you'd recommend?

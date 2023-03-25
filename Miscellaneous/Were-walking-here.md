@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # We're walking here
 
 Once daily, I take a walk around the neighborhood\. Just a few blocks, no great distance or excess exercise, and my wide always walks with me\.

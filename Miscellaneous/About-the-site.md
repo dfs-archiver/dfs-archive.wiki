@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # About the site
 
 I’m a grumpy old fart, and this is my website\. I write about stuff\. That's the only thing that happens here, but there are some recurring themes:

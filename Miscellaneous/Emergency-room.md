@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # Emergency room
 
 Spoiler: I’m still alive, or having a nice afterlife\.

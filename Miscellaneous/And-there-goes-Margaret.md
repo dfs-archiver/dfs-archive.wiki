@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # And there goes Margaret\.
 
 Two summers ago, I returned to Seattle, where I mostly grew up\. Planning the trip, I thought about who I’d want to see while I was there — family, of course, and a few old friends, but who else? Margaret’s name came to mind immediately\.

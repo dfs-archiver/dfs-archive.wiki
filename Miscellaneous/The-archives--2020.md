@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The archives — 2020
 
 > [2018](The-archives--2018) ♦ [2019](The-archives--2019) ♦ 2020 ♦ [2021](The-archives--2021) ♦ [2022](The-archives--2022) ♦ [2023](The-archives--2023)  

@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # And there goes Ralph\.
 
 Ralph was my brother, but I never knew him well\. I'm not sure whether it was a ruling by the juvenile court, or a difficult decision made by my parents, but Ralph largely left the family when he was about 11, and I was 8\. When we visited him, the sign out front called it a "Children's Center," but I accompanied my parents for a few of those visits, and it was a prison\. Calling it a 'children's center' was like calling a morgue a 'rest area'\.

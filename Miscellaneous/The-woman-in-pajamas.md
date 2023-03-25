@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The woman in pajamas
 
 I don't remember which route it was, but a few days ago my a bus driver was _ridiculously_ COVID\-conscious, for a date so late in the pandemic\.

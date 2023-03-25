@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # The boy upstairs
 
 A few months ago, a family moved into the unit directly above mine in this apartment building, and they're a bloody pain in my ass\. Their son screams, stomps, throws tantrums, and especially likes jumping up and down on the floor, often\. Their floor, of course, is my ceiling\.

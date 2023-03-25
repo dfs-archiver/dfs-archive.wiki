@@ -1,5 +1,3 @@
-<style type="text/css">p{text-align:justify;}</style>
-
 # My ride home from Dick's
 
 [After eating my Dick's](Dicks-under-the-lights), I walked to the \#60 bus stop for a long ride home, but hey, wait a minute\.
