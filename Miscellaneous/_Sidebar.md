@@ -3,10 +3,10 @@
 **[Home](/dfs-archiver/dfs-archive/wiki)**
 
 * [Pathetic Life](/dfs-archiver/dfs-archive/wiki/PL-01)
-* [Breakfast at the Diner](/dfs-archiver/dfs-archive/wiki/BAD-01)
-* [Neverending Film Festival](/dfs-archiver/dfs-archive/wiki/NFF-01)
-* [Cranky Old Fart](/dfs-archiver/dfs-archive/wiki/COF-01)
-* [Miscellaneous](/dfs-archiver/dfs-archive/wiki/)
+* [Breakfast at the Diner](/dfs-archiver/dfs-archive/wiki/BAD-001)
+* [Neverending Film Festival](/dfs-archiver/dfs-archive/wiki/NFF-001)
+* [Cranky Old Fart](/dfs-archiver/dfs-archive/wiki/COF-001)
+* [Miscellaneous](/dfs-archiver/dfs-archive/wiki/20-for-a-spare-toilet)
   * [20-for-a-spare-toilet](/dfs-archiver/dfs-archive/wiki/20-for-a-spare-toilet)
   * [30-mph](/dfs-archiver/dfs-archive/wiki/30-mph)
   * [4th-of-July-picnic](/dfs-archiver/dfs-archive/wiki/4th-of-July-picnic)
